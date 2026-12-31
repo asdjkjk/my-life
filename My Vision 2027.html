@@ -1,0 +1,1150 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no" />
+  <title>My Vision 2027 🎀</title>
+  <!-- Tailwind CSS -->
+  <script src="https://cdn.tailwindcss.com"></script>
+  <!-- Google Fonts: Playfair Display & Inter -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Playfair+Display:ital,wght@0,500;0,600;0,700;1,400&display=swap" rel="stylesheet">
+  <style>
+    :root {
+      /* Default: Pastel mix */
+      --bg-main: #F9F5EB;
+      --bg-sidebar: #F4EFE3;
+      --bg-card-1: #FDF6E3; /* Soft Butter Yellow */
+      --bg-card-2: #E8F0F8; /* Soft Pastel Blue */
+      --bg-card-3: #F7E9EC; /* Soft Blush Pink */
+      --bg-card-4: #EDF3EA; /* Soft Sage Cream */
+      --bg-card-5: #F1ECF7; /* Soft Lavender Mist */
+      --bg-surface: #FFFFFF;
+      --text-main: #2F2B28;
+      --text-muted: #706A64;
+      --border-soft: #E5DDD0;
+      --accent: #6D9DC5;
+      --accent-soft: #D7E6F3;
+      --ring-track: #EFE3E6;
+      --ring-fill: #D98DA0;
+      --banner-grad: linear-gradient(135deg, #F6E2B3 0%, #F4C9D6 52%, #BDD4EB 100%);
+    }
+
+    /* Palette: Plum planner */
+    body[data-theme="plum"] {
+      --bg-main: #F7F2F5;
+      --bg-sidebar: #2E1F2A;
+      --bg-card-1: #FFFFFF;
+      --bg-card-2: #F3EBF0;
+      --bg-card-3: #EDE2EA;
+      --bg-card-4: #F5EDF2;
+      --bg-card-5: #EAE0E8;
+      --bg-surface: #FFFFFF;
+      --text-main: #2C1E28;
+      --text-muted: #735B6B;
+      --border-soft: #DFD2DA;
+      --accent: #8E4B72;
+      --accent-soft: #E9D5E1;
+      --ring-track: #E5D6DF;
+      --ring-fill: #8E4B72;
+      --banner-grad: linear-gradient(135deg, #D9B8CB 0%, #B88DA7 55%, #8E637E 100%);
+    }
+
+    /* Palette: Dusty rose */
+    body[data-theme="dusty-rose"] {
+      --bg-main: #FAF3F2;
+      --bg-sidebar: #F4E6E4;
+      --bg-card-1: #FFFFFF;
+      --bg-card-2: #F7E8E6;
+      --bg-card-3: #F2DFDC;
+      --bg-card-4: #F9ECEA;
+      --bg-card-5: #EFE0DF;
+      --bg-surface: #FFFFFF;
+      --text-main: #3D2B2A;
+      --text-muted: #826765;
+      --border-soft: #E8D5D3;
+      --accent: #C08280;
+      --accent-soft: #F0D9D8;
+      --ring-track: #ECD7D6;
+      --ring-fill: #C08280;
+      --banner-grad: linear-gradient(135deg, #F5D5D2 0%, #E7B7B5 55%, #D9A2A1 100%);
+    }
+
+    /* Palette: Champagne */
+    body[data-theme="champagne"] {
+      --bg-main: #FBF8F3;
+      --bg-sidebar: #F2ECE1;
+      --bg-card-1: #FFFFFF;
+      --bg-card-2: #F7F1E7;
+      --bg-card-3: #F2EADF;
+      --bg-card-4: #F9F4EC;
+      --bg-card-5: #EFE6D8;
+      --bg-surface: #FFFFFF;
+      --text-main: #332D26;
+      --text-muted: #786D61;
+      --border-soft: #E4DACB;
+      --accent: #B0926A;
+      --accent-soft: #E8DDD0;
+      --ring-track: #E7DED1;
+      --ring-fill: #B0926A;
+      --banner-grad: linear-gradient(135deg, #F3E5CF 0%, #E6D2B5 55%, #D5BC98 100%);
+    }
+
+    /* Palette: Espresso */
+    body[data-theme="espresso"] {
+      --bg-main: #F5F1ED;
+      --bg-sidebar: #2A211C;
+      --bg-card-1: #FFFFFF;
+      --bg-card-2: #EFE8E1;
+      --bg-card-3: #E9DFD6;
+      --bg-card-4: #F2ECE6;
+      --bg-card-5: #E6DBD1;
+      --bg-surface: #FFFFFF;
+      --text-main: #2A211C;
+      --text-muted: #6E5C51;
+      --border-soft: #DDD0C5;
+      --accent: #7A543E;
+      --accent-soft: #E5D7CC;
+      --ring-track: #E0D3C8;
+      --ring-fill: #7A543E;
+      --banner-grad: linear-gradient(135deg, #D9C3B0 0%, #B8987E 55%, #8D6B53 100%);
+    }
+
+    body {
+      background-color: var(--bg-main);
+      color: var(--text-main);
+      font-family: 'Inter', sans-serif;
+      -webkit-tap-highlight-color: transparent;
+      overflow-x: hidden;
+    }
+
+    .font-serif-title {
+      font-family: 'Playfair Display', Georgia, serif;
+    }
+
+    .sidebar-surface {
+      background-color: var(--bg-sidebar);
+      border-color: var(--border-soft);
+    }
+
+    body[data-theme="plum"] .sidebar-surface,
+    body[data-theme="espresso"] .sidebar-surface {
+      color: #F4ECEF;
+    }
+
+    body[data-theme="plum"] .sidebar-nav-btn,
+    body[data-theme="espresso"] .sidebar-nav-btn {
+      color: #E7DCE2;
+    }
+
+    .sidebar-nav-btn.active {
+      background-color: var(--accent-soft);
+      color: var(--text-main);
+      font-weight: 600;
+    }
+
+    body[data-theme="plum"] .sidebar-nav-btn.active,
+    body[data-theme="espresso"] .sidebar-nav-btn.active {
+      background-color: #FFFFFF;
+      color: #2A211C;
+    }
+
+    .pastel-card {
+      border: 1px solid var(--border-soft);
+      border-radius: 1.25rem;
+      transition: transform 0.15s ease, box-shadow 0.15s ease;
+    }
+
+    .card-1 { background-color: var(--bg-card-1); }
+    .card-2 { background-color: var(--bg-card-2); }
+    .card-3 { background-color: var(--bg-card-3); }
+    .card-4 { background-color: var(--bg-card-4); }
+    .card-5 { background-color: var(--bg-card-5); }
+
+    .banner-hero {
+      background: var(--banner-grad);
+    }
+
+    .custom-check {
+      appearance: none;
+      -webkit-appearance: none;
+      width: 19px;
+      height: 19px;
+      border-radius: 6px;
+      border: 1.6px solid var(--accent);
+      background: var(--bg-surface);
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      cursor: pointer;
+      flex-shrink: 0;
+      transition: all 0.15s ease;
+    }
+
+    .custom-check:checked {
+      background-color: var(--accent);
+      border-color: var(--accent);
+    }
+
+    .custom-check:checked::after {
+      content: "✓";
+      color: #ffffff;
+      font-size: 12px;
+      font-weight: 700;
+      line-height: 1;
+    }
+
+    /* Drawer animation */
+    #sidebar-drawer {
+      transition: transform 0.28s cubic-bezier(0.4, 0, 0.2, 1);
+    }
+
+    /* Cute subtle scrollbar */
+    ::-webkit-scrollbar { width: 6px; height: 6px; }
+    ::-webkit-scrollbar-thumb { background: var(--border-soft); border-radius: 9999px; }
+
+    /* Progress ring animation */
+    .progress-ring-circle {
+      transition: stroke-dashoffset 0.5s ease;
+      transform: rotate(-90deg);
+      transform-origin: 50% 50%;
+    }
+  </style>
+</head>
+<body data-theme="pastel-mix" class="min-h-screen flex flex-col">
+
+  <!-- TOP HEADER BAR -->
+  <header class="sticky top-0 z-30 border-b px-4 sm:px-6 py-3 backdrop-blur-md" style="background-color: rgba(249,245,235,0.88); border-color: var(--border-soft);">
+    <div class="max-w-7xl mx-auto flex flex-wrap items-center justify-between gap-3">
+      <div class="flex items-center gap-3 min-w-0">
+        <!-- Mobile Menu Button -->
+        <button onclick="toggleSidebar(true)" class="lg:hidden p-2 rounded-xl border bg-white/80 hover:bg-white transition" style="border-color: var(--border-soft);" aria-label="Open menu">
+          <svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="1.8" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M4 6h16M4 12h16M4 18h16"/></svg>
+        </button>
+        <div class="min-w-0">
+          <h1 class="font-serif-title text-2xl sm:text-3xl font-semibold tracking-tight flex items-center gap-2 truncate">
+            <span id="header-app-title">My Vision 2027</span>
+            <span class="text-xl sm:text-2xl" aria-hidden="true">🎀</span>
+          </h1>
+          <p id="header-app-motto" class="text-xs sm:text-sm truncate" style="color: var(--text-muted);">
+            One year, every part of your life.
+          </p>
+        </div>
+      </div>
+
+      <!-- Right Controls -->
+      <div class="flex items-center gap-2 flex-wrap">
+        <span id="sync-status" class="hidden sm:inline-flex items-center gap-1.5 text-xs px-2.5 py-1 rounded-full border bg-white/70" style="border-color: var(--border-soft); color: var(--text-muted);">
+          <span class="w-1.5 h-1.5 rounded-full bg-emerald-500"></span>
+          Saved and synced
+        </span>
+        <button onclick="openCustomizeModal()" class="px-3.5 py-1.5 text-xs sm:text-sm font-medium rounded-xl border bg-white hover:shadow-sm transition" style="border-color: var(--border-soft);">
+          Customize
+        </button>
+        <button onclick="exportData()" class="px-3 py-1.5 text-xs sm:text-sm font-medium rounded-xl border bg-white hover:shadow-sm transition" style="border-color: var(--border-soft);">
+          Export
+        </button>
+        <label class="px-3 py-1.5 text-xs sm:text-sm font-medium rounded-xl border bg-white hover:shadow-sm transition cursor-pointer" style="border-color: var(--border-soft);">
+          Import
+          <input type="file" accept=".json" onchange="importData(event)" class="hidden" />
+        </label>
+      </div>
+    </div>
+  </header>
+
+  <!-- APP BODY: SIDEBAR + MAIN -->
+  <div class="flex-1 flex max-w-7xl w-full mx-auto relative">
+
+    <!-- MOBILE BACKDROP -->
+    <div id="sidebar-backdrop" onclick="toggleSidebar(false)" class="fixed inset-0 bg-black/30 backdrop-blur-[2px] z-40 hidden lg:hidden"></div>
+
+    <!-- SIDEBAR NAVIGATION -->
+    <aside id="sidebar-drawer" class="sidebar-surface fixed inset-y-0 left-0 z-50 w-64 border-r p-4 flex flex-col transform -translate-x-full lg:translate-x-0 lg:static lg:h-auto lg:min-h-[calc(100vh-80px)] overflow-y-auto shrink-0">
+      <div class="flex items-center justify-between lg:hidden mb-4 pb-2 border-b" style="border-color: var(--border-soft);">
+        <span class="font-serif-title text-lg font-semibold">Sections 🎀</span>
+        <button onclick="toggleSidebar(false)" class="p-1.5 rounded-lg hover:bg-black/5">✕</button>
+      </div>
+      <nav id="sidebar-nav" class="space-y-1 text-sm flex-1">
+        <!-- Populated dynamically from state.sections -->
+      </nav>
+      <div class="pt-4 mt-4 border-t text-[11px] flex items-center justify-between opacity-75" style="border-color: var(--border-soft);">
+        <span>Offline-ready</span>
+        <span>🦋 ♡</span>
+      </div>
+    </aside>
+
+    <!-- MAIN CONTENT -->
+    <main id="main-content" class="flex-1 p-4 sm:p-6 lg:p-8 min-w-0 pb-24">
+      <!-- Populated dynamically by renderCurrentView() -->
+    </main>
+  </div>
+
+  <!-- FLOATING QUICK ADD BUTTON (+) -->
+  <button onclick="openQuickAddModal()" title="Quick add" class="fixed bottom-5 right-5 z-30 w-13 h-13 sm:w-14 sm:h-14 rounded-full shadow-lg flex items-center justify-center text-2xl font-light text-white transition transform hover:scale-105 active:scale-95" style="background-color: var(--accent);">
+    +
+  </button>
+
+  <!-- ========================================== -->
+  <!-- CUSTOMIZE MODAL                            -->
+  <!-- ========================================== -->
+  <div id="customize-modal" class="fixed inset-0 z-50 hidden items-center justify-center bg-black/40 backdrop-blur-xs p-4">
+    <div class="bg-white rounded-2xl shadow-2xl border w-full max-w-md max-h-[88vh] flex flex-col overflow-hidden" style="border-color: var(--border-soft);">
+      <div class="px-5 py-4 border-b flex items-center justify-between" style="border-color: var(--border-soft);">
+        <h2 class="font-serif-title text-xl font-semibold">Customize</h2>
+        <button onclick="closeCustomizeModal()" class="text-lg opacity-60 hover:opacity-100 px-1">✕</button>
+      </div>
+
+      <div class="p-5 overflow-y-auto space-y-4 text-sm flex-1">
+        <div>
+          <label class="block text-xs font-medium mb-1" style="color: var(--text-muted);">Dashboard name</label>
+          <input id="cust-name" type="text" class="w-full px-3 py-2 rounded-xl border bg-[#FCFBF8] focus:outline-none focus:ring-2" style="border-color: var(--border-soft);" />
+        </div>
+        <div>
+          <label class="block text-xs font-medium mb-1" style="color: var(--text-muted);">Motto or verse</label>
+          <input id="cust-motto" type="text" class="w-full px-3 py-2 rounded-xl border bg-[#FCFBF8] focus:outline-none" style="border-color: var(--border-soft);" />
+        </div>
+        <div>
+          <label class="block text-xs font-medium mb-1" style="color: var(--text-muted);">Your name</label>
+          <input id="cust-user" type="text" placeholder="e.g. Boss" class="w-full px-3 py-2 rounded-xl border bg-[#FCFBF8] focus:outline-none" style="border-color: var(--border-soft);" />
+        </div>
+        <div>
+          <label class="block text-xs font-medium mb-1" style="color: var(--text-muted);">Verse or quote</label>
+          <textarea id="cust-quote" rows="2" placeholder="Add a verse or quote that keeps you going..." class="w-full px-3 py-2 rounded-xl border bg-[#FCFBF8] focus:outline-none" style="border-color: var(--border-soft);"></textarea>
+        </div>
+        <div>
+          <label class="block text-xs font-medium mb-1" style="color: var(--text-muted);">Colour palette</label>
+          <select id="cust-theme" class="w-full px-3 py-2 rounded-xl border bg-[#FCFBF8] focus:outline-none" style="border-color: var(--border-soft);">
+            <option value="plum">Plum planner</option>
+            <option value="pastel-mix">Pastel mix</option>
+            <option value="dusty-rose">Dusty rose</option>
+            <option value="champagne">Champagne</option>
+            <option value="espresso">Espresso</option>
+          </select>
+        </div>
+        <div class="grid grid-cols-2 gap-3">
+          <div>
+            <label class="block text-xs font-medium mb-1" style="color: var(--text-muted);">Currency symbol</label>
+            <input id="cust-currency" type="text" class="w-full px-3 py-2 rounded-xl border bg-[#FCFBF8] focus:outline-none" style="border-color: var(--border-soft);" />
+          </div>
+          <div>
+            <label class="block text-xs font-medium mb-1" style="color: var(--text-muted);">Weekly goal target</label>
+            <input id="cust-weekly-goal" type="number" min="1" class="w-full px-3 py-2 rounded-xl border bg-[#FCFBF8] focus:outline-none" style="border-color: var(--border-soft);" />
+          </div>
+        </div>
+
+        <div class="pt-2">
+          <p class="text-xs font-medium mb-2" style="color: var(--text-muted);">Section names. Uncheck to hide.</p>
+          <div id="cust-sections-list" class="space-y-2"></div>
+        </div>
+      </div>
+
+      <div class="px-5 py-3 border-t flex items-center justify-end gap-2 bg-[#FCFBF8]" style="border-color: var(--border-soft);">
+        <button onclick="closeCustomizeModal()" class="px-4 py-2 text-xs font-medium rounded-xl border bg-white" style="border-color: var(--border-soft);">Cancel</button>
+        <button onclick="saveCustomizeSettings()" class="px-5 py-2 text-xs font-semibold rounded-xl text-white shadow-sm" style="background-color: var(--accent);">Save</button>
+      </div>
+    </div>
+  </div>
+
+  <!-- ========================================== -->
+  <!-- QUICK ADD MODAL                            -->
+  <!-- ========================================== -->
+  <div id="quick-modal" class="fixed inset-0 z-50 hidden items-center justify-center bg-black/40 backdrop-blur-xs p-4">
+    <div class="bg-white rounded-2xl shadow-2xl border w-full max-w-sm overflow-hidden" style="border-color: var(--border-soft);">
+      <div class="px-5 py-4 border-b flex items-center justify-between" style="border-color: var(--border-soft);">
+        <h3 id="quick-modal-title" class="font-serif-title text-lg font-semibold">Quick Add</h3>
+        <button onclick="closeQuickAddModal()" class="text-lg opacity-60 hover:opacity-100">✕</button>
+      </div>
+      <form id="quick-modal-form" onsubmit="submitQuickAdd(event)" class="p-5 space-y-3 text-sm">
+        <div id="quick-modal-fields" class="space-y-3"></div>
+        <button type="submit" class="w-full py-2.5 rounded-xl text-white font-semibold text-xs shadow-sm" style="background-color: var(--accent);">Add Item</button>
+      </form>
+    </div>
+  </div>
+
+  <!-- TOAST -->
+  <div id="toast" class="fixed bottom-20 left-1/2 -translate-x-1/2 z-[60] hidden px-4 py-2 rounded-full text-xs font-medium text-white shadow-lg" style="background-color: #2F2B28;"></div>
+
+  <script>
+    const STORAGE_KEY = 'my_vision_2027_state_v1';
+
+    const BANNER_GRADIENTS = [
+      'linear-gradient(135deg, #F6E2B3 0%, #F4C9D6 52%, #BDD4EB 100%)',
+      'linear-gradient(135deg, #D9E8F5 0%, #EDE4F5 50%, #F9E3E8 100%)',
+      'linear-gradient(135deg, #E8F0E4 0%, #F5EEDB 50%, #F3D9DE 100%)',
+      'linear-gradient(135deg, #F3DFD2 0%, #EBC7C5 55%, #C9D8E8 100%)',
+      'linear-gradient(135deg, #E8DCF2 0%, #D3E1F2 55%, #F2DCE4 100%)'
+    ];
+
+    const DEFAULT_SECTIONS = [
+      { id: 'today', name: 'Today', visible: true, icon: '🏠', ring: false, isArea: false },
+      { id: 'calendar', name: 'Calendar', visible: true, icon: '📅', ring: false, isArea: false },
+      { id: 'finances', name: 'Finances', visible: true, icon: '💰', ring: true, isArea: true },
+      { id: 'proton', name: 'Proton / YS Autoworld', visible: true, icon: '🚗', ring: true, isArea: true },
+      { id: 'health', name: 'Health & wellness', visible: true, icon: '🧘‍♀️', ring: true, isArea: true },
+      { id: 'personal-growth', name: 'Personal growth', visible: true, icon: '🌱', ring: true, isArea: true },
+      { id: 'travel', name: 'Travel', visible: true, icon: '✈️', ring: true, isArea: true },
+      { id: 'sunday-reset', name: 'Sunday reset', visible: true, icon: '🕯️', ring: false, isArea: true },
+      { id: 'reading-room', name: 'Reading room', visible: true, icon: '📚', ring: true, isArea: true },
+      { id: 'bucket-list', name: 'Bucket list', visible: true, icon: '✨', ring: true, isArea: true },
+      { id: 'wishlist', name: 'Wishlist', visible: true, icon: '🎀', ring: false, isArea: true },
+      { id: 'important-dates', name: 'Important dates', visible: true, icon: '📌', ring: false, isArea: true },
+      { id: 'vision-board', name: 'Vision board', visible: true, icon: '🖼️', ring: false, isArea: false },
+      /* Optional Hideable Sections */
+      { id: 'meals', name: 'Meals & groceries', visible: false, icon: '🥗', ring: false, isArea: true },
+      { id: 'home', name: 'Home', visible: false, icon: '🏡', ring: false, isArea: true },
+      { id: 'faith', name: 'Faith', visible: false, icon: '🤍', ring: false, isArea: true },
+      { id: 'motherhood', name: 'Motherhood', visible: false, icon: '🧸', ring: false, isArea: true },
+      { id: 'wedding', name: 'Wedding', visible: false, icon: '💍', ring: false, isArea: true },
+      { id: 'letters', name: 'Letters to me', visible: false, icon: '💌', ring: false, isArea: true }
+    ];
+
+    function emptyAreaData() {
+      return {
+        photoUrl: '',
+        goals: [],
+        habits: [],
+        journal: [],
+        countdowns: [],
+        todos: []
+      };
+    }
+
+    const DEFAULT_STATE = {
+      settings: {
+        appName: 'My Vision 2027',
+        motto: 'One year, every part of your life.',
+        userName: 'Boss',
+        quote: '',
+        theme: 'pastel-mix',
+        currency: 'RM',
+        weeklyGoal: 3,
+        bannerIdx: 0
+      },
+      sections: DEFAULT_SECTIONS,
+      activeView: 'today',
+      priorities: [
+        { id: 'p-1', text: 'Semak KPI & pipeline jualan cawangan Proton', done: false },
+        { id: 'p-2', text: 'Follow-up lead pelanggan baru YS Autoworld', done: false },
+        { id: 'p-3', text: 'Rancang rutin kesihatan & bajet 2027', done: false }
+      ],
+      finances: [
+        { id: 'f-1', date: '2026-12-30', type: 'income', desc: 'Komisen & Jualan Proton', category: 'Proton / YS Autoworld', amount: 4800 },
+        { id: 'f-2', date: '2026-12-31', type: 'expense', desc: 'Operasi & kopi pagi', category: 'Lifestyle', amount: 185 }
+      ],
+      visionBoard: [
+        { id: 'v-1', title: 'Cawangan Proton / YS Autoworld Stabil & Berkembang', url: '', note: 'Capai sasaran jualan bulanan & team yang sistematik pada 2027.' },
+        { id: 'v-2', title: 'Ruang Hidup Tenang & Minimalis', url: '', note: 'Keseimbangan kerja, kesihatan, dan kebebasan kewangan.' }
+      ],
+      areas: {
+        proton: {
+          photoUrl: '',
+          goals: [
+            { id: 'g-pr-1', text: 'Capai target jualan bulanan cawangan Proton / YS Autoworld', done: true },
+            { id: 'g-pr-2', text: 'Kemaskini sistem follow-up pelanggan & stok kenderaan', done: false }
+          ],
+          habits: [
+            { id: 'h-pr-1', text: 'Semak KPI & pipeline jualan pagi', days: [true, true, true, false, true, false, false] }
+          ],
+          journal: [
+            { id: 'j-pr-1', date: 'Dec 31, 2026', text: 'Fokus utama 2027: kuatkan operasi cawangan Proton / YS Autoworld dan pastikan follow-up lead konsisten setiap hari.' }
+          ],
+          countdowns: [
+            { id: 'c-pr-1', title: 'Q1 Sales Target Review', date: '2027-03-31' }
+          ],
+          todos: [
+            { id: 't-pr-1', text: 'Semak KPI & pipeline jualan cawangan Proton', due: '2027-01-04', done: false },
+            { id: 't-pr-2', text: 'Follow-up lead pelanggan baru', due: '2027-01-02', done: false }
+          ]
+        },
+        'personal-growth': {
+          photoUrl: '',
+          goals: [
+            { id: 'g-pg-1', text: 'Baca 12 buku pembangunan diri sepanjang 2027', done: false },
+            { id: 'g-pg-2', text: 'Tulis refleksi mingguan setiap Ahad', done: true }
+          ],
+          habits: [
+            { id: 'h-pg-1', text: 'Jurnal 5 minit sebelum tidur', days: [true, true, false, true, true, false, false] }
+          ],
+          journal: [],
+          countdowns: [],
+          todos: []
+        },
+        finances: emptyAreaData(),
+        health: emptyAreaData(),
+        travel: emptyAreaData(),
+        'sunday-reset': emptyAreaData(),
+        'reading-room': emptyAreaData(),
+        'bucket-list': emptyAreaData(),
+        wishlist: emptyAreaData(),
+        'important-dates': emptyAreaData(),
+        meals: emptyAreaData(),
+        home: emptyAreaData(),
+        faith: emptyAreaData(),
+        motherhood: emptyAreaData(),
+        wedding: emptyAreaData(),
+        letters: emptyAreaData()
+      }
+    };
+
+    let state = loadState();
+    let quickContext = { mode: 'global', areaId: null, subType: null };
+
+    function loadState() {
+      try {
+        const raw = localStorage.getItem(STORAGE_KEY);
+        if (!raw) return JSON.parse(JSON.stringify(DEFAULT_STATE));
+        const parsed = JSON.parse(raw);
+        return {
+          ...JSON.parse(JSON.stringify(DEFAULT_STATE)),
+          ...parsed,
+          settings: { ...DEFAULT_STATE.settings, ...(parsed.settings || {}) },
+          areas: { ...DEFAULT_STATE.areas, ...(parsed.areas || {}) }
+        };
+      } catch (e) {
+        return JSON.parse(JSON.stringify(DEFAULT_STATE));
+      }
+    }
+
+    function saveState() {
+      try {
+        localStorage.setItem(STORAGE_KEY, JSON.stringify(state));
+        const status = document.getElementById('sync-status');
+        if (status) {
+          status.innerHTML = `<span class="w-1.5 h-1.5 rounded-full bg-emerald-500"></span> Saved and synced`;
+        }
+      } catch (e) {
+        showToast('Could not save to localStorage');
+      }
+    }
+
+    function showToast(msg) {
+      const t = document.getElementById('toast');
+      t.textContent = msg;
+      t.classList.remove('hidden');
+      clearTimeout(window.__toastTimer);
+      window.__toastTimer = setTimeout(() => t.classList.add('hidden'), 2400);
+    }
+
+    function escapeHtml(s) {
+      return String(s || '').replace(/[&<>"']/g, m => ({ '&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;' }[m]));
+    }
+
+    function formatMoney(num) {
+      const n = Number(num) || 0;
+      return `${state.settings.currency || 'RM'} ${n.toLocaleString('en-MY', { minimumFractionDigits: 2, maximumFractionDigits: 2 })}`;
+    }
+
+    function getArea(id) {
+      if (!state.areas[id]) state.areas[id] = emptyAreaData();
+      return state.areas[id];
+    }
+
+    function getAreaGoalPercent(id) {
+      const area = getArea(id);
+      if (!area.goals || area.goals.length === 0) return 0;
+      const done = area.goals.filter(g => g.done).length;
+      return Math.round((done / area.goals.length) * 100);
+    }
+
+    function toggleSidebar(open) {
+      const drawer = document.getElementById('sidebar-drawer');
+      const backdrop = document.getElementById('sidebar-backdrop');
+      if (open) {
+        drawer.classList.remove('-translate-x-full');
+        backdrop.classList.remove('hidden');
+      } else {
+        drawer.classList.add('-translate-x-full');
+        backdrop.classList.add('hidden');
+      }
+    }
+
+    function applyThemeAndHeader() {
+      document.body.setAttribute('data-theme', state.settings.theme || 'pastel-mix');
+      document.getElementById('header-app-title').textContent = state.settings.appName || 'My Vision 2027';
+      document.getElementById('header-app-motto').textContent = state.settings.motto || 'One year, every part of your life.';
+      document.documentElement.style.setProperty('--banner-grad', BANNER_GRADIENTS[state.settings.bannerIdx % BANNER_GRADIENTS.length]);
+    }
+
+    function renderSidebar() {
+      const nav = document.getElementById('sidebar-nav');
+      nav.innerHTML = state.sections
+        .filter(s => s.visible)
+        .map(s => `
+          <button onclick="switchView('${s.id}')" class="sidebar-nav-btn w-full flex items-center gap-2.5 px-3 py-2 rounded-xl text-left transition ${state.activeView === s.id ? 'active shadow-xs' : 'hover:bg-black/5'}">
+            <span class="text-sm w-5 text-center">${s.icon || '•'}</span>
+            <span class="truncate">${escapeHtml(s.name)}</span>
+          </button>
+        `).join('');
+    }
+
+    function switchView(id) {
+      state.activeView = id;
+      saveState();
+      renderSidebar();
+      renderCurrentView();
+      if (window.innerWidth < 1024) toggleSidebar(false);
+    }
+
+    function cycleBanner() {
+      state.settings.bannerIdx = (state.settings.bannerIdx + 1) % BANNER_GRADIENTS.length;
+      saveState();
+      applyThemeAndHeader();
+      showToast('Banner updated');
+    }
+
+    function renderCurrentView() {
+      const main = document.getElementById('main-content');
+      const v = state.activeView;
+
+      if (v === 'today') {
+        main.innerHTML = renderTodayView();
+      } else if (v === 'calendar') {
+        main.innerHTML = renderCalendarView();
+      } else if (v === 'vision-board') {
+        main.innerHTML = renderVisionBoardView();
+      } else {
+        main.innerHTML = renderLifeAreaView(v);
+      }
+    }
+
+    function renderTodayView() {
+      const now = new Date();
+      const hour = now.getHours();
+      const greetWord = hour < 12 ? 'Good morning' : hour < 18 ? 'Good afternoon' : 'Good evening';
+      const dateStr = now.toLocaleDateString('en-US', { weekday: 'long', month: 'long', day: 'numeric' });
+      const monthYearStr = now.toLocaleDateString('en-US', { month: 'long', year: 'numeric' });
+      const userName = state.settings.userName || 'Boss';
+      const quoteText = state.settings.quote?.trim() || 'Add a verse or quote that keeps you going, in Customize.';
+
+      const ringSections = state.sections.filter(s => s.visible && s.ring);
+      const radius = 34;
+      const circumference = 2 * Math.PI * radius;
+
+      const ringsHtml = ringSections.map(s => {
+        const pct = getAreaGoalPercent(s.id);
+        const offset = circumference - (pct / 100) * circumference;
+        return `
+          <button onclick="switchView('${s.id}')" class="flex flex-col items-center gap-2 group">
+            <div class="relative w-20 h-20">
+              <svg class="w-20 h-20" viewBox="0 0 80 80">
+                <circle cx="40" cy="40" r="${radius}" fill="none" stroke="var(--ring-track)" stroke-width="7" />
+                <circle class="progress-ring-circle" cx="40" cy="40" r="${radius}" fill="none" stroke="var(--ring-fill)" stroke-width="7" stroke-linecap="round"
+                  stroke-dasharray="${circumference}" stroke-dashoffset="${offset}" />
+              </svg>
+              <span class="absolute inset-0 flex items-center justify-center text-sm font-semibold">${pct}%</span>
+            </div>
+            <span class="text-xs font-medium text-center leading-tight group-hover:underline">${escapeHtml(s.name)}</span>
+          </button>
+        `;
+      }).join('');
+
+      const prioritiesHtml = state.priorities.length
+        ? state.priorities.map(p => `
+            <div class="flex items-center justify-between gap-3 py-2 border-b last:border-0" style="border-color: var(--border-soft);">
+              <label class="flex items-center gap-3 flex-1 cursor-pointer min-w-0">
+                <input type="checkbox" class="custom-check" ${p.done ? 'checked' : ''} onchange="togglePriority('${p.id}')" />
+                <span class="text-sm ${p.done ? 'line-through opacity-55' : ''}">${escapeHtml(p.text)}</span>
+              </label>
+              <button onclick="deletePriority('${p.id}')" class="text-xs opacity-40 hover:opacity-100">✕</button>
+            </div>
+          `).join('')
+        : `<p class="text-sm opacity-60">What matters most right now?</p>`;
+
+      return `
+        <div class="space-y-5 max-w-4xl">
+          <!-- Month Banner -->
+          <div class="banner-hero pastel-card p-6 sm:p-8 relative overflow-hidden flex flex-col justify-between min-h-[140px]">
+            <div class="flex justify-end gap-2 text-lg mb-2" aria-hidden="true">
+              <span>🦋</span><span>🎀</span><span>💗</span>
+            </div>
+            <div class="flex flex-wrap items-end justify-between gap-3">
+              <div class="bg-white/85 backdrop-blur-xs px-4 py-2 rounded-xl shadow-xs">
+                <h2 class="font-serif-title text-2xl sm:text-4xl font-semibold">${monthYearStr}</h2>
+              </div>
+              <button onclick="cycleBanner()" class="text-xs font-medium px-3 py-1.5 rounded-xl bg-white/90 hover:bg-white border shadow-xs transition" style="border-color: var(--border-soft);">
+                Change banner
+              </button>
+            </div>
+          </div>
+
+          <!-- Greeting -->
+          <div class="pt-1">
+            <h2 class="font-serif-title text-3xl sm:text-4xl font-semibold tracking-tight">
+              ${greetWord}, ${escapeHtml(userName)}.
+            </h2>
+            <p class="text-sm italic mt-1" style="color: var(--text-muted);">${dateStr}</p>
+          </div>
+
+          <!-- Quote Box -->
+          <div class="pastel-card bg-white/85 px-5 py-4 flex items-center justify-between gap-3 border-l-4" style="border-left-color: var(--ring-fill);">
+            <p class="text-sm italic" style="color: var(--text-muted);">${escapeHtml(quoteText)}</p>
+            <button onclick="openCustomizeModal()" class="text-lg shrink-0" title="Edit quote">🦋</button>
+          </div>
+
+          <!-- Top Three Priorities -->
+          <div class="pastel-card card-1 p-5 sm:p-6">
+            <div class="flex items-center justify-between mb-3">
+              <h3 class="font-serif-title text-lg font-semibold flex items-center gap-2">💗 Top three priorities</h3>
+              <button onclick="openQuickAddModal('priority')" class="text-xs font-medium px-3 py-1 rounded-lg bg-white border hover:shadow-xs" style="border-color: var(--border-soft);">+ Add</button>
+            </div>
+            <div>${prioritiesHtml}</div>
+          </div>
+
+          <!-- Goal Progress Rings -->
+          <div class="pastel-card card-2 p-5 sm:p-6">
+            <div class="flex items-center justify-between mb-5">
+              <h3 class="font-serif-title text-lg font-semibold flex items-center gap-2">🦋 Goal progress</h3>
+              <span class="text-xs" style="color: var(--text-muted);">Tap a ring to open</span>
+            </div>
+            <div class="grid grid-cols-2 sm:grid-cols-3 md:grid-cols-4 gap-5">
+              ${ringsHtml}
+            </div>
+          </div>
+        </div>
+      `;
+    }
+
+    function renderLifeAreaView(areaId) {
+      const sec = state.sections.find(s => s.id === areaId) || { id: areaId, name: areaId, icon: '✨' };
+      const data = getArea(areaId);
+      const pct = getAreaGoalPercent(areaId);
+      const dayLabels = ['M', 'T', 'W', 'T', 'F', 'S', 'S'];
+
+      const photoHeader = data.photoUrl
+        ? `<div class="h-36 sm:h-44 rounded-2xl overflow-hidden border mb-4 relative" style="border-color: var(--border-soft);">
+             <img src="${escapeHtml(data.photoUrl)}" alt="${escapeHtml(sec.name)}" class="w-full h-full object-cover" onerror="this.style.display='none'" />
+             <button onclick="changeFolderPhoto('${areaId}')" class="absolute bottom-3 right-3 text-xs font-medium px-3 py-1.5 rounded-xl bg-white/90 border shadow-xs" style="border-color: var(--border-soft);">Change folder photo</button>
+           </div>`
+        : `<button onclick="changeFolderPhoto('${areaId}')" class="text-xs font-medium px-3.5 py-1.5 rounded-xl bg-white border hover:shadow-xs mb-4" style="border-color: var(--border-soft);">Change folder photo</button>`;
+
+      /* Optional Finances Summary Card inside Finances section */
+      let financeBlock = '';
+      if (areaId === 'finances') {
+        const inc = state.finances.filter(f => f.type === 'income').reduce((a, b) => a + Number(b.amount), 0);
+        const exp = state.finances.filter(f => f.type === 'expense').reduce((a, b) => a + Number(b.amount), 0);
+        financeBlock = `
+          <div class="pastel-card bg-white p-5 space-y-4">
+            <div class="flex items-center justify-between">
+              <h3 class="font-serif-title text-lg font-semibold">💰 Cashflow (${state.settings.currency})</h3>
+              <button onclick="openQuickAddModal('finance')" class="text-xs font-medium px-3 py-1 rounded-lg bg-[#FCFBF8] border" style="border-color: var(--border-soft);">+ Add</button>
+            </div>
+            <div class="grid grid-cols-3 gap-2 text-center">
+              <div class="p-2.5 rounded-xl card-4"><p class="text-[11px] opacity-70">Income</p><p class="font-semibold text-xs sm:text-sm text-emerald-700">${formatMoney(inc)}</p></div>
+              <div class="p-2.5 rounded-xl card-3"><p class="text-[11px] opacity-70">Expenses</p><p class="font-semibold text-xs sm:text-sm text-rose-700">${formatMoney(exp)}</p></div>
+              <div class="p-2.5 rounded-xl card-2"><p class="text-[11px] opacity-70">Net</p><p class="font-semibold text-xs sm:text-sm">${formatMoney(inc - exp)}</p></div>
+            </div>
+            <div class="space-y-1.5 text-xs max-h-48 overflow-y-auto">
+              ${state.finances.map(f => `
+                <div class="flex items-center justify-between py-1.5 border-b last:border-0" style="border-color: var(--border-soft);">
+                  <div><p class="font-medium">${escapeHtml(f.desc)}</p><p class="opacity-60 text-[10px]">${f.date} • ${escapeHtml(f.category)}</p></div>
+                  <div class="flex items-center gap-2">
+                    <span class="font-semibold ${f.type === 'income' ? 'text-emerald-700' : 'text-rose-700'}">${f.type === 'income' ? '+' : '-'}${formatMoney(f.amount)}</span>
+                    <button onclick="deleteFinance('${f.id}')" class="opacity-40 hover:opacity-100">✕</button>
+                  </div>
+                </div>
+              `).join('')}
+            </div>
+          </div>
+        `;
+      }
+
+      return `
+        <div class="space-y-4 max-w-4xl">
+          <div>
+            <h2 class="font-serif-title text-3xl font-semibold flex items-center gap-2 mb-2">
+              <span>${sec.icon || '✨'}</span>
+              <span>${escapeHtml(sec.name)}</span>
+            </h2>
+            ${photoHeader}
+          </div>
+
+          ${financeBlock}
+
+          <!-- 1. Goals Card -->
+          <div class="pastel-card card-1 p-5">
+            <div class="flex items-center justify-between mb-3">
+              <div class="flex items-center gap-2">
+                <h3 class="font-serif-title text-lg font-semibold">💗 Goals</h3>
+                <span class="text-xs px-2 py-0.5 rounded-full bg-white/80 font-medium">${pct}%</span>
+              </div>
+              <button onclick="openQuickAddModal('area', '${areaId}', 'goals')" class="text-xs font-medium px-3 py-1 rounded-lg bg-white border" style="border-color: var(--border-soft);">+ Add</button>
+            </div>
+            <div class="w-full h-2 rounded-full bg-white/70 overflow-hidden mb-3">
+              <div class="h-full rounded-full transition-all duration-300" style="width:${pct}%; background-color: var(--ring-fill);"></div>
+            </div>
+            ${data.goals.length ? data.goals.map(g => `
+              <div class="flex items-center justify-between gap-2 py-1.5 border-b last:border-0" style="border-color: var(--border-soft);">
+                <label class="flex items-center gap-2.5 flex-1 cursor-pointer">
+                  <input type="checkbox" class="custom-check" ${g.done ? 'checked' : ''} onchange="toggleAreaItem('${areaId}','goals','${g.id}')" />
+                  <span class="text-sm ${g.done ? 'line-through opacity-55' : ''}">${escapeHtml(g.text)}</span>
+                </label>
+                <button onclick="deleteAreaItem('${areaId}','goals','${g.id}')" class="text-xs opacity-40 hover:opacity-100">✕</button>
+              </div>
+            `).join('') : `<p class="text-sm opacity-60">Add your first goal to start the progress ring.</p>`}
+          </div>
+
+          <!-- 2. Habits, last 7 days -->
+          <div class="pastel-card card-2 p-5">
+            <div class="flex items-center justify-between mb-3">
+              <h3 class="font-serif-title text-lg font-semibold">🦋 Habits, last 7 days</h3>
+              <button onclick="openQuickAddModal('area', '${areaId}', 'habits')" class="text-xs font-medium px-3 py-1 rounded-lg bg-white border" style="border-color: var(--border-soft);">+ Add</button>
+            </div>
+            ${data.habits.length ? data.habits.map(h => `
+              <div class="flex flex-wrap items-center justify-between gap-3 py-2 border-b last:border-0" style="border-color: var(--border-soft);">
+                <div class="flex items-center gap-2">
+                  <span class="text-sm font-medium">${escapeHtml(h.text)}</span>
+                  <button onclick="deleteAreaItem('${areaId}','habits','${h.id}')" class="text-[11px] opacity-40 hover:opacity-100">✕</button>
+                </div>
+                <div class="flex items-center gap-1.5">
+                  ${dayLabels.map((dl, idx) => `
+                    <button onclick="toggleHabitDay('${areaId}','${h.id}',${idx})" class="w-7 h-7 rounded-full text-[10px] font-semibold border transition ${
+                      h.days[idx] ? 'text-white border-transparent' : 'bg-white/80'
+                    }" style="${h.days[idx] ? 'background-color: var(--accent);' : 'border-color: var(--border-soft);'}">${dl}</button>
+                  `).join('')}
+                </div>
+              </div>
+            `).join('') : `<p class="text-sm opacity-60">Add a habit, then tap a day to mark it.</p>`}
+          </div>
+
+          <!-- 3. Journal -->
+          <div class="pastel-card card-3 p-5">
+            <div class="flex items-center justify-between mb-3">
+              <h3 class="font-serif-title text-lg font-semibold">🎀 Journal</h3>
+              <button onclick="openQuickAddModal('area', '${areaId}', 'journal')" class="text-xs font-medium px-3 py-1 rounded-lg bg-white border" style="border-color: var(--border-soft);">+ Add</button>
+            </div>
+            ${data.journal.length ? data.journal.map(j => `
+              <div class="bg-white/75 rounded-xl p-3 mb-2 last:mb-0 border" style="border-color: var(--border-soft);">
+                <div class="flex justify-between items-center text-[11px] opacity-60 mb-1">
+                  <span>${escapeHtml(j.date)}</span>
+                  <button onclick="deleteAreaItem('${areaId}','journal','${j.id}')" class="hover:opacity-100">✕</button>
+                </div>
+                <p class="text-sm leading-relaxed">${escapeHtml(j.text)}</p>
+              </div>
+            `).join('') : `<p class="text-sm opacity-60">Nothing written yet.</p>`}
+          </div>
+
+          <!-- 4. Countdowns -->
+          <div class="pastel-card card-4 p-5">
+            <div class="flex items-center justify-between mb-3">
+              <h3 class="font-serif-title text-lg font-semibold">💗 Countdowns</h3>
+              <button onclick="openQuickAddModal('area', '${areaId}', 'countdowns')" class="text-xs font-medium px-3 py-1 rounded-lg bg-white border" style="border-color: var(--border-soft);">+ Add</button>
+            </div>
+            ${data.countdowns.length ? data.countdowns.map(c => {
+              const daysLeft = Math.ceil((new Date(c.date) - new Date()) / (1000 * 60 * 60 * 24));
+              const label = daysLeft >= 0 ? `${daysLeft} days left` : `${Math.abs(daysLeft)} days ago`;
+              return `
+                <div class="flex items-center justify-between py-2 border-b last:border-0" style="border-color: var(--border-soft);">
+                  <div>
+                    <p class="text-sm font-medium">${escapeHtml(c.title)}</p>
+                    <p class="text-[11px] opacity-60">${escapeHtml(c.date)}</p>
+                  </div>
+                  <div class="flex items-center gap-2">
+                    <span class="text-xs font-semibold px-2.5 py-1 rounded-full bg-white/85">${label}</span>
+                    <button onclick="deleteAreaItem('${areaId}','countdowns','${c.id}')" class="text-xs opacity-40 hover:opacity-100">✕</button>
+                  </div>
+                </div>
+              `;
+            }).join('') : `<p class="text-sm opacity-60">Add a date you're looking forward to.</p>`}
+          </div>
+
+          <!-- 5. To-dos and deadlines -->
+          <div class="pastel-card card-5 p-5">
+            <div class="flex items-center justify-between mb-3">
+              <h3 class="font-serif-title text-lg font-semibold">🦋 To-dos and deadlines</h3>
+              <button onclick="openQuickAddModal('area', '${areaId}', 'todos')" class="text-xs font-medium px-3 py-1 rounded-lg bg-white border" style="border-color: var(--border-soft);">+ Add</button>
+            </div>
+            ${data.todos.length ? data.todos.map(t => `
+              <div class="flex items-center justify-between gap-2 py-1.5 border-b last:border-0" style="border-color: var(--border-soft);">
+                <label class="flex items-center gap-2.5 flex-1 cursor-pointer">
+                  <input type="checkbox" class="custom-check" ${t.done ? 'checked' : ''} onchange="toggleAreaItem('${areaId}','todos','${t.id}')" />
+                  <span class="text-sm ${t.done ? 'line-through opacity-55' : ''}">${escapeHtml(t.text)}</span>
+                </label>
+                <div class="flex items-center gap-2">
+                  ${t.due ? `<span class="text-[11px] opacity-60">${escapeHtml(t.due)}</span>` : ''}
+                  <button onclick="deleteAreaItem('${areaId}','todos','${t.id}')" class="text-xs opacity-40 hover:opacity-100">✕</button>
+                </div>
+              </div>
+            `).join('') : `<p class="text-sm opacity-60">No deadlines yet.</p>`}
+          </div>
+        </div>
+      `;
+    }
+
+    function renderCalendarView() {
+      const now = new Date();
+      const y = now.getFullYear(), m = now.getMonth();
+      const monthName = now.toLocaleDateString('en-US', { month: 'long', year: 'numeric' });
+      const firstDay = new Date(y, m, 1).getDay();
+      const days = new Date(y, m + 1, 0).getDate();
+      let cells = '';
+      for (let i = 0; i < firstDay; i++) cells += `<div class="h-12 sm:h-16 rounded-xl bg-white/30"></div>`;
+      for (let d = 1; d <= days; d++) {
+        const isToday = d === now.getDate();
+        cells += `<div class="h-12 sm:h-16 rounded-xl border flex items-center justify-center text-sm font-medium ${isToday ? 'text-white shadow-sm' : 'bg-white/80'}" style="${isToday ? 'background-color: var(--accent); border-color: var(--accent);' : 'border-color: var(--border-soft);'}">${d}</div>`;
+      }
+      return `
+        <div class="max-w-4xl space-y-4">
+          <h2 class="font-serif-title text-3xl font-semibold">📅 Calendar</h2>
+          <div class="pastel-card card-2 p-5">
+            <h3 class="font-serif-title text-xl font-semibold mb-4">${monthName}</h3>
+            <div class="grid grid-cols-7 gap-1.5 text-center text-[11px] font-semibold opacity-60 mb-2">
+              <div>Sun</div><div>Mon</div><div>Tue</div><div>Wed</div><div>Thu</div><div>Fri</div><div>Sat</div>
+            </div>
+            <div class="grid grid-cols-7 gap-1.5">${cells}</div>
+          </div>
+        </div>
+      `;
+    }
+
+    function renderVisionBoardView() {
+      return `
+        <div class="max-w-4xl space-y-4">
+          <div class="flex items-center justify-between">
+            <h2 class="font-serif-title text-3xl font-semibold">🖼️ Vision board</h2>
+            <button onclick="openQuickAddModal('vision')" class="text-xs font-medium px-3.5 py-2 rounded-xl bg-white border shadow-xs" style="border-color: var(--border-soft);">+ Add Vision</button>
+          </div>
+          <div class="grid grid-cols-1 sm:grid-cols-2 gap-4">
+            ${state.visionBoard.map(v => `
+              <div class="pastel-card card-3 overflow-hidden flex flex-col">
+                ${v.url ? `<img src="${escapeHtml(v.url)}" class="w-full h-44 object-cover" onerror="this.style.display='none'" />` : `<div class="h-24 banner-hero flex items-center justify-center text-3xl">🎀</div>`}
+                <div class="p-4 flex-1 flex flex-col justify-between">
+                  <div>
+                    <h3 class="font-serif-title text-lg font-semibold">${escapeHtml(v.title)}</h3>
+                    <p class="text-xs opacity-75 mt-1">${escapeHtml(v.note)}</p>
+                  </div>
+                  <button onclick="deleteVision('${v.id}')" class="self-end text-xs opacity-50 hover:opacity-100 mt-3">Remove</button>
+                </div>
+              </div>
+            `).join('')}
+          </div>
+        </div>
+      `;
+    }
+
+    /* Actions */
+    function togglePriority(id) {
+      const p = state.priorities.find(x => x.id === id);
+      if (p) p.done = !p.done;
+      saveState(); renderCurrentView();
+    }
+    function deletePriority(id) {
+      state.priorities = state.priorities.filter(x => x.id !== id);
+      saveState(); renderCurrentView();
+    }
+    function toggleAreaItem(areaId, listKey, itemId) {
+      const item = getArea(areaId)[listKey].find(x => x.id === itemId);
+      if (item) item.done = !item.done;
+      saveState(); renderCurrentView();
+    }
+    function deleteAreaItem(areaId, listKey, itemId) {
+      getArea(areaId)[listKey] = getArea(areaId)[listKey].filter(x => x.id !== itemId);
+      saveState(); renderCurrentView();
+    }
+    function toggleHabitDay(areaId, habitId, dayIdx) {
+      const h = getArea(areaId).habits.find(x => x.id === habitId);
+      if (h) h.days[dayIdx] = !h.days[dayIdx];
+      saveState(); renderCurrentView();
+    }
+    function deleteFinance(id) {
+      state.finances = state.finances.filter(f => f.id !== id);
+      saveState(); renderCurrentView();
+    }
+    function deleteVision(id) {
+      state.visionBoard = state.visionBoard.filter(v => v.id !== id);
+      saveState(); renderCurrentView();
+    }
+    function changeFolderPhoto(areaId) {
+      const url = prompt('Paste image URL for this section cover (leave empty to reset):', getArea(areaId).photoUrl || '');
+      if (url === null) return;
+      getArea(areaId).photoUrl = url.trim();
+      saveState(); renderCurrentView();
+    }
+
+    /* Customize Modal */
+    function openCustomizeModal() {
+      document.getElementById('cust-name').value = state.settings.appName;
+      document.getElementById('cust-motto').value = state.settings.motto;
+      document.getElementById('cust-user').value = state.settings.userName;
+      document.getElementById('cust-quote').value = state.settings.quote;
+      document.getElementById('cust-theme').value = state.settings.theme;
+      document.getElementById('cust-currency').value = state.settings.currency;
+      document.getElementById('cust-weekly-goal').value = state.settings.weeklyGoal;
+
+      document.getElementById('cust-sections-list').innerHTML = state.sections.map((s, idx) => `
+        <div class="flex items-center gap-2.5">
+          <input type="checkbox" class="custom-check" id="cust-sec-vis-${idx}" ${s.visible ? 'checked' : ''} />
+          <input type="text" id="cust-sec-name-${idx}" value="${escapeHtml(s.name)}" class="flex-1 px-3 py-1.5 rounded-xl border bg-[#FCFBF8] text-xs" style="border-color: var(--border-soft);" />
+        </div>
+      `).join('');
+
+      document.getElementById('customize-modal').classList.remove('hidden');
+      document.getElementById('customize-modal').classList.add('flex');
+    }
+
+    function closeCustomizeModal() {
+      document.getElementById('customize-modal').classList.add('hidden');
+      document.getElementById('customize-modal').classList.remove('flex');
+    }
+
+    function saveCustomizeSettings() {
+      state.settings.appName = document.getElementById('cust-name').value.trim() || 'My Vision 2027';
+      state.settings.motto = document.getElementById('cust-motto').value.trim() || 'One year, every part of your life.';
+      state.settings.userName = document.getElementById('cust-user').value.trim() || 'Boss';
+      state.settings.quote = document.getElementById('cust-quote').value.trim();
+      state.settings.theme = document.getElementById('cust-theme').value;
+      state.settings.currency = document.getElementById('cust-currency').value.trim() || 'RM';
+      state.settings.weeklyGoal = parseInt(document.getElementById('cust-weekly-goal').value, 10) || 3;
+
+      state.sections.forEach((s, idx) => {
+        s.visible = document.getElementById(`cust-sec-vis-${idx}`).checked;
+        const renamed = document.getElementById(`cust-sec-name-${idx}`).value.trim();
+        if (renamed) s.name = renamed;
+      });
+
+      saveState();
+      applyThemeAndHeader();
+      renderSidebar();
+      renderCurrentView();
+      closeCustomizeModal();
+      showToast('Settings saved 🎀');
+    }
+
+    /* Quick Add Modal */
+    function openQuickAddModal(mode = 'auto', areaId = null, subType = null) {
+      if (mode === 'auto') {
+        if (state.activeView === 'today') mode = 'priority';
+        else if (state.activeView === 'vision-board') mode = 'vision';
+        else { mode = 'area'; areaId = state.activeView; subType = 'todos'; }
+      }
+      quickContext = { mode, areaId, subType };
+      const titleEl = document.getElementById('quick-modal-title');
+      const fields = document.getElementById('quick-modal-fields');
+
+      if (mode === 'priority') {
+        titleEl.textContent = 'Add Priority';
+        fields.innerHTML = `<input id="qm-text" type="text" required placeholder="What matters most today?" class="w-full px-3 py-2 rounded-xl border bg-[#FCFBF8]" style="border-color: var(--border-soft);" />`;
+      } else if (mode === 'finance') {
+        titleEl.textContent = 'Add Finance Entry';
+        fields.innerHTML = `
+          <select id="qm-fin-type" class="w-full px-3 py-2 rounded-xl border bg-[#FCFBF8]" style="border-color: var(--border-soft);">
+            <option value="income">Income (+)</option><option value="expense">Expense (-)</option>
+          </select>
+          <input id="qm-fin-desc" type="text" required placeholder="Description" class="w-full px-3 py-2 rounded-xl border bg-[#FCFBF8]" style="border-color: var(--border-soft);" />
+          <input id="qm-fin-amt" type="number" step="0.01" required placeholder="Amount (${state.settings.currency})" class="w-full px-3 py-2 rounded-xl border bg-[#FCFBF8]" style="border-color: var(--border-soft);" />
+          <input id="qm-fin-cat" type="text" placeholder="Category (e.g. Proton)" class="w-full px-3 py-2 rounded-xl border bg-[#FCFBF8]" style="border-color: var(--border-soft);" />
+        `;
+      } else if (mode === 'vision') {
+        titleEl.textContent = 'Add Vision Card';
+        fields.innerHTML = `
+          <input id="qm-v-title" type="text" required placeholder="Vision title" class="w-full px-3 py-2 rounded-xl border bg-[#FCFBF8]" style="border-color: var(--border-soft);" />
+          <input id="qm-v-url" type="url" placeholder="Image URL (optional)" class="w-full px-3 py-2 rounded-xl border bg-[#FCFBF8]" style="border-color: var(--border-soft);" />
+          <textarea id="qm-v-note" rows="2" placeholder="Why this matters..." class="w-full px-3 py-2 rounded-xl border bg-[#FCFBF8]" style="border-color: var(--border-soft);"></textarea>
+        `;
+      } else if (mode === 'area') {
+        titleEl.textContent = `Add ${subType === 'countdowns' ? 'Countdown' : subType.slice(0, -1)}`;
+        if (subType === 'countdowns') {
+          fields.innerHTML = `
+            <input id="qm-text" type="text" required placeholder="Event title" class="w-full px-3 py-2 rounded-xl border bg-[#FCFBF8]" style="border-color: var(--border-soft);" />
+            <input id="qm-date" type="date" required class="w-full px-3 py-2 rounded-xl border bg-[#FCFBF8]" style="border-color: var(--border-soft);" />
+          `;
+        } else if (subType === 'todos') {
+          fields.innerHTML = `
+            <input id="qm-text" type="text" required placeholder="Task description" class="w-full px-3 py-2 rounded-xl border bg-[#FCFBF8]" style="border-color: var(--border-soft);" />
+            <input id="qm-date" type="date" class="w-full px-3 py-2 rounded-xl border bg-[#FCFBF8]" style="border-color: var(--border-soft);" />
+          `;
+        } else if (subType === 'journal') {
+          fields.innerHTML = `<textarea id="qm-text" rows="4" required placeholder="Write your thoughts..." class="w-full px-3 py-2 rounded-xl border bg-[#FCFBF8]" style="border-color: var(--border-soft);"></textarea>`;
+        } else {
+          fields.innerHTML = `<input id="qm-text" type="text" required placeholder="Enter title..." class="w-full px-3 py-2 rounded-xl border bg-[#FCFBF8]" style="border-color: var(--border-soft);" />`;
+        }
+      }
+
+      document.getElementById('quick-modal').classList.remove('hidden');
+      document.getElementById('quick-modal').classList.add('flex');
+    }
+
+    function closeQuickAddModal() {
+      document.getElementById('quick-modal').classList.add('hidden');
+      document.getElementById('quick-modal').classList.remove('flex');
+    }
+
+    function submitQuickAdd(e) {
+      e.preventDefault();
+      const { mode, areaId, subType } = quickContext;
+
+      if (mode === 'priority') {
+        state.priorities.push({ id: 'p-' + Date.now(), text: document.getElementById('qm-text').value.trim(), done: false });
+      } else if (mode === 'finance') {
+        state.finances.unshift({
+          id: 'f-' + Date.now(),
+          date: new Date().toISOString().split('T')[0],
+          type: document.getElementById('qm-fin-type').value,
+          desc: document.getElementById('qm-fin-desc').value.trim(),
+          amount: parseFloat(document.getElementById('qm-fin-amt').value) || 0,
+          category: document.getElementById('qm-fin-cat').value.trim() || 'General'
+        });
+      } else if (mode === 'vision') {
+        state.visionBoard.unshift({
+          id: 'v-' + Date.now(),
+          title: document.getElementById('qm-v-title').value.trim(),
+          url: document.getElementById('qm-v-url').value.trim(),
+          note: document.getElementById('qm-v-note').value.trim()
+        });
+      } else if (mode === 'area') {
+        const area = getArea(areaId);
+        const text = document.getElementById('qm-text').value.trim();
+        if (subType === 'goals') area.goals.push({ id: 'g-' + Date.now(), text, done: false });
+        if (subType === 'habits') area.habits.push({ id: 'h-' + Date.now(), text, days: [false,false,false,false,false,false,false] });
+        if (subType === 'journal') area.journal.unshift({ id: 'j-' + Date.now(), date: new Date().toLocaleDateString('en-US', { month:'short', day:'numeric', year:'numeric' }), text });
+        if (subType === 'countdowns') area.countdowns.push({ id: 'c-' + Date.now(), title: text, date: document.getElementById('qm-date').value });
+        if (subType === 'todos') area.todos.push({ id: 't-' + Date.now(), text, due: document.getElementById('qm-date').value, done: false });
+      }
+
+      saveState();
+      renderCurrentView();
+      closeQuickAddModal();
+      showToast('Added!');
+    }
+
+    /* Export / Import JSON */
+    function exportData() {
+      const blob = new Blob([JSON.stringify(state, null, 2)], { type: 'application/json' });
+      const url = URL.createObjectURL(blob);
+      const a = document.createElement('a');
+      a.href = url;
+      a.download = `my-vision-2027-backup-${new Date().toISOString().split('T')[0]}.json`;
+      a.click();
+      URL.revokeObjectURL(url);
+      showToast('Backup exported');
+    }
+
+    function importData(event) {
+      const file = event.target.files[0];
+      if (!file) return;
+      const reader = new FileReader();
+      reader.onload = function(e) {
+        try {
+          state = JSON.parse(e.target.result);
+          saveState();
+          applyThemeAndHeader();
+          renderSidebar();
+          renderCurrentView();
+          showToast('Backup imported!');
+        } catch (err) {
+          showToast('Invalid JSON file');
+        }
+      };
+      reader.readAsText(file);
+      event.target.value = '';
+    }
+
+    /* Init */
+    window.addEventListener('DOMContentLoaded', () => {
+      applyThemeAndHeader();
+      renderSidebar();
+      renderCurrentView();
+    });
+  </script>
+</body>
+</html>
